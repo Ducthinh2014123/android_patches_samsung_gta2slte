@@ -1,5 +1,9 @@
 # android_patches_samsung_gta2slte
 
+> **Notice:** Thank you for your support! **Android 11 (LineageOS 18.1)** is officially no longer supported. Please switch to the latest **LineageOS 24.0** releases for ongoing support. Thank you!
+>
+> **Thông báo:** Cảm ơn các bạn đã đồng hành cùng mình! **Android 11** chính thức không còn được hỗ trợ nữa nhé, các bạn có thể chuyển sang **LineageOS 24.0** bản mới nhất để được support nhé. Cảm ơn các bạn!
+
 Source patches, helper scripts, and manifest notes for **LineageOS 24.0 (`android-17.0.0_r1`)** on **Samsung Galaxy Tab A 8.0 2017 LTE (`SM-T385`, `gta2slte`, `msm8917`)** running **Linux 4.19.325**.
 
 ## Repositories (`lineage-24.0`)
