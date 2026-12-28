@@ -6,6 +6,8 @@
 
 Source patches, helper scripts, and manifest notes for **LineageOS 24.0 (`android-17.0.0_r1`)** on **Samsung Galaxy Tab A 8.0 2017 LTE (`SM-T385`, `gta2slte`, `msm8917`)** running **Linux 4.19.325**.
 
+> **Community & Testing:** Join the [gta2slte / msm8937 Telegram Group](https://t.me/gta2slte_community) for ROM builds, patches, bug reports, and logs.
+
 ## Repositories (`lineage-24.0`)
 
 - **Device tree:** `https://github.com/Ducthinh2014123/android_device_samsung_gta2slte` (`device/samsung/gta2slte`)
